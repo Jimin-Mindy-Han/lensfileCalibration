@@ -5,7 +5,7 @@ import numpy as np
 # 설정
 # =========================
 
-IMAGE_PATH = "checkerboard_pan_left_distortion_on.jpg"
+IMAGE_PATH = "no_undistort_applied.jpg"
 
 # checkerboard 내부 코너 개수
 # 예: 가로 10칸, 세로 7칸이면 내부 코너는 9 x 6
