@@ -67,8 +67,12 @@ pip install opencv-python numpy matplotlib
 - **직선 휨:** 가로줄이 선 길이 대비 휜 정도. 1 m 길이의 직선이 OFF에서는 약 1.1 cm, ON에서는 약 0.2 cm 휜 것과 같음
 
 아래 이미지에서 빨간색 점은 검출된 Checkerboard 코너, 초록 선과 파란 선은 각각 가로줄과 세로줄 코너로 피팅한 직선. 
+
 평평하지 않은 Checkerboard로 보정한 결과에서 코너가 직선에서 다소 벗어나 있음을 확인할 수 있음.
+
 카메라 내부 Lens Distortion 기능을 ON 한 결과에서는 코너가 직선에 잘 fitting 됨을 확인할 수 있다.
+
+위의 결과표에서도 휜 정도가 5배 정도 차이난다.
 
 | 평평하지 않은 Checkerboard로 보정한 결과 | 카메라 내부 Lens Distortion ON 결과 |
 |---|---|
