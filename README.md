@@ -59,8 +59,8 @@ pip install opencv-python numpy matplotlib
 
 | 조건 | 직선도 RMSE | 최대 오차 | 직선의 휜 정도 |
 |---|---|---|---|
-| 평평하지 않은 Checkerboard로 계산한 왜곡 계수 적용 (카메라 Lens Distortion 보정 OFF) | 2.51 px | 8.6 px | 1.09 % |
-| 카메라 Lens Distortion 보정 ON | 0.44 px | 1.9 px | 0.19 % |
+| 평평하지 않은 Checkerboard로 추정한 왜곡 계수 적용 결과 | 2.51 px | 8.6 px | 1.09 % |
+| 카메라 Lens Distortion 보정 ON 결과 | 0.44 px | 1.9 px | 0.19 % |
 
 - **직선도 RMSE:** Checkerboard 코너가 fitting된 직선에서 평균적으로 벗어난 거리
 - **최대 오차:** 직선에서 가장 많이 벗어난 코너까지의 거리
